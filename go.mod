@@ -6,10 +6,10 @@ require (
 	github.com/go-openapi/errors v0.22.9
 	github.com/go-openapi/runtime v0.33.6
 	github.com/go-openapi/strfmt v0.28.0
-	github.com/go-openapi/swag/conv v0.30.0
+	github.com/go-openapi/swag/conv v0.30.1
 	github.com/go-openapi/swag/jsonutils v0.30.0
 	github.com/go-openapi/swag/stringutils v0.30.0
-	github.com/go-openapi/swag/typeutils v0.30.0
+	github.com/go-openapi/swag/typeutils v0.30.1
 	github.com/go-openapi/validate v1.0.5
 )
 
